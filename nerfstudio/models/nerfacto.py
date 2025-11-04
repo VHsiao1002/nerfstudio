@@ -320,6 +320,8 @@ class NerfactoModel(Model):
             "accumulation": accumulation,
             "depth": depth,
             "expected_depth": expected_depth,
+            "weights": weights,
+            "weights_list": weights_list,
         }
 
         if self.config.predict_normals:
